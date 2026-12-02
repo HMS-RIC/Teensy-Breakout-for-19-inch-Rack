@@ -1,0 +1,10 @@
+.history/
+*-backups/
+*.lck
+*.kicad_prl
+_autosave-*
+fp-info-cache
+.gitpwd/
+*-bak
+.DS_Store
+Thumbs.db
