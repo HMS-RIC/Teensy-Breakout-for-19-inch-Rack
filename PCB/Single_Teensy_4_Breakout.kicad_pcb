@@ -16967,7 +16967,7 @@
 		(at 252.0061 69.4436 -90)
 		(descr "SMALL OUTLINE INTEGRATED CIRCUIT\n\nbody 3.9 mm/JEDEC MS-012AC")
 		(property "Reference" "U2"
-			(at -5.08 -0.635 -0)
+			(at -5.08 -0.635 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "4b9e3db6-e67b-472c-92c5-a11193722b2b")
@@ -17424,7 +17424,7 @@
 		(at 98.9711 66.2686 180)
 		(descr "HEADER")
 		(property "Reference" "P1"
-			(at -13.97 5.08 -0)
+			(at -13.97 5.08 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "4ab9e536-50b6-43e8-bcfa-27e8f45b62dd")
@@ -17437,7 +17437,7 @@
 			)
 		)
 		(property "Value" "75869-16"
-			(at -13.97 -5.715 -0)
+			(at -13.97 -5.715 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "5ca95a80-f44c-4dbd-8c7a-1262e8378265")
@@ -18345,7 +18345,7 @@
 		(at 217.0811 142.4686 -90)
 		(descr "Solder jumper")
 		(property "Reference" "SJ_B0"
-			(at -1.27 -5.588 -0)
+			(at -1.27 -5.588 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "97b38681-4c19-41b6-95aa-14972ccfb5df")
@@ -23824,7 +23824,7 @@
 		(at 246.2911 77.6986 90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R48"
-			(at -3.302 1.143 -0)
+			(at -3.302 1.143 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "c6941f58-6066-4832-8d4c-237ff9308c7d")
@@ -23998,7 +23998,7 @@
 		(at 46.5201 73.8886 90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R19"
-			(at -2.54 -1.016 -0)
+			(at -2.54 -1.016 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "db519903-03a6-4cc6-b479-5c47f82d1ef1")
@@ -24359,7 +24359,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 1 0 -0)
+			(at 1 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "5bbeaa28-8e1f-4f29-a3d6-9df86effb0f9")
@@ -24776,7 +24776,7 @@
 			)
 		)
 		(property "Value" "F-1X04-SIP-100-32"
-			(at 6.35 -1.27 -0)
+			(at 6.35 -1.27 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "f991cce5-04e1-49e0-90c2-db6a53eed80a")
@@ -25118,7 +25118,7 @@
 		(at 56.4261 70.0786 -90)
 		(descr "SMALL OUTLINE INTEGRATED CIRCUIT\n\nbody 3.9 mm/JEDEC MS-012AC")
 		(property "Reference" "U1"
-			(at -5.08 -1.905 -0)
+			(at -5.08 -1.905 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "7e590341-6908-4fd0-ae7e-13550271e8d0")
@@ -25934,7 +25934,7 @@
 		(at 52.6161 114.5286 90)
 		(descr "Ceramic Chip Capacitor KEMET 0805 reflow solder\n\nMetric Code Size 2012")
 		(property "Reference" "C2"
-			(at 2.78 -0.27 -0)
+			(at 2.78 -0.27 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "2334723d-6c3f-4efe-b4d8-82fbd357e5bd")
@@ -26056,7 +26056,7 @@
 		(at 258.9911 77.6986 90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R43"
-			(at -3.429 1.524 -0)
+			(at -3.429 1.524 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "5747eb82-b949-4c7c-9c76-5e8f86863422")
@@ -26244,7 +26244,7 @@
 			)
 		)
 		(property "Value" "F-1X04-SIP-100-32"
-			(at 6.35 -1.27 -0)
+			(at 6.35 -1.27 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "92e4f3a0-7c04-4e28-9253-03af07a3ed79")
@@ -26412,7 +26412,7 @@
 		(at 37.3761 80.2386 180)
 		(descr "RESISTOR\n\nMELF 0.25 W")
 		(property "Reference" "R24"
-			(at -1.27 1.27 -0)
+			(at -1.27 1.27 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "b615c1e2-aca4-4cb2-b7a1-977a074aa5cd")
@@ -26425,7 +26425,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at -1.27 -2.54 -0)
+			(at -1.27 -2.54 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "f011dd92-08fe-4dcf-b4d6-1eb93b9d814a")
@@ -28185,7 +28185,7 @@
 		(at -24.2189 117.7036 180)
 		(descr "Ceramic Chip Capacitor KEMET 0805 reflow solder\n\nMetric Code Size 2012")
 		(property "Reference" "C1"
-			(at 0.27 -2.3 -0)
+			(at 0.27 -2.3 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "ce81f9cb-f84a-45f2-ad0d-65f9574a90dc")
@@ -28198,7 +28198,7 @@
 			)
 		)
 		(property "Value" ""
-			(at -1 -1.9 -0)
+			(at -1 -1.9 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "ff92ee3d-35bc-4c00-95f8-7aec547b3345")
@@ -29218,7 +29218,7 @@
 		(at 62.7761 78.3336 90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R15"
-			(at -3.175 2.413 -0)
+			(at -3.175 2.413 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "1932c3de-0791-42f6-8fd7-01656939a8ac")
@@ -29751,7 +29751,7 @@
 		(at 314.8711 75.7936 90)
 		(descr "Small Outline Transistor")
 		(property "Reference" "T3"
-			(at -5.0292 1.016 -0)
+			(at -5.0292 1.016 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "49be1e7e-3d50-47e5-bdc5-b583e8b5a65f")
@@ -30571,7 +30571,7 @@
 		(at 198.0311 66.2686 180)
 		(descr "HEADER")
 		(property "Reference" "P2"
-			(at -31.115 5.715 -0)
+			(at -31.115 5.715 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "cc2a4145-57fc-4544-bc82-6264db10ba58")
@@ -30584,7 +30584,7 @@
 			)
 		)
 		(property "Value" "75869-16"
-			(at -13.97 -5.715 -0)
+			(at -13.97 -5.715 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "3b981a72-0f84-45f2-a350-42e335bb52ee")
@@ -31492,7 +31492,7 @@
 		(at 50.7111 78.3336 90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R20"
-			(at -3.302 1.016 -0)
+			(at -3.302 1.016 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "6378a949-2f0d-4172-b141-52ceca415e18")
@@ -31666,7 +31666,7 @@
 		(at 8.1661 75.1586 90)
 		(descr "Small Outline Transistor")
 		(property "Reference" "T2"
-			(at -5.2832 1.016 -0)
+			(at -5.2832 1.016 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "a9f45b7e-ab3e-4f17-9118-ded3e034236c")
@@ -32301,7 +32301,7 @@
 		(at 244.8941 69.4436 180)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R50"
-			(at -0.508 1.27 -0)
+			(at -0.508 1.27 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "af492b56-824d-4972-b239-39c52605d6c2")
@@ -32314,7 +32314,7 @@
 			)
 		)
 		(property "Value" "10M"
-			(at -1.016 -2.286 -0)
+			(at -1.016 -2.286 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "6e2bf518-e2d3-4f90-a0e7-373d18f6fe32")
@@ -32475,7 +32475,7 @@
 		(at 13.2461 80.2386 180)
 		(descr "RESISTOR\n\nMELF 0.25 W")
 		(property "Reference" "R23"
-			(at -1.27 1.27 -0)
+			(at -1.27 1.27 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "9ca72da5-e56c-4cc5-8fe3-958d54957bd4")
@@ -32488,7 +32488,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at -1.27 -2.54 -0)
+			(at -1.27 -2.54 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "28d699b6-5168-4c51-9560-3e4af982d4b6")
@@ -32648,7 +32648,7 @@
 		(uuid "a2cd8e42-f760-460a-ba84-e8fbf678fd31")
 		(at -33.1089 69.4436 180)
 		(property "Reference" "U3"
-			(at -0.8255 4.5085 -0)
+			(at -0.8255 4.5085 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "679c5058-57da-4020-83f1-8dbce1508231")
@@ -32661,7 +32661,7 @@
 			)
 		)
 		(property "Value" "V_REG_MIC5209"
-			(at -1.0795 -0.1905 -0)
+			(at -1.0795 -0.1905 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "ffe8bdc2-2d41-4ee0-86e2-59267f33a03e")
@@ -33230,7 +33230,7 @@
 		(at 29.7561 75.1586 90)
 		(descr "Small Outline Transistor")
 		(property "Reference" "T1"
-			(at -5.2832 1.016 -0)
+			(at -5.2832 1.016 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "1e0fce24-3a7e-481e-9239-8217bfbaaa2c")
@@ -37127,7 +37127,7 @@
 		(at 294.5511 75.7936 90)
 		(descr "Small Outline Transistor")
 		(property "Reference" "T4"
-			(at -5.0292 1.016 -0)
+			(at -5.0292 1.016 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "1525d5f4-4c48-4618-8950-48bfb094f02c")
@@ -37588,7 +37588,7 @@
 		(at 305.9811 117.7036 180)
 		(descr "Ceramic Chip Capacitor KEMET 0805 reflow solder\n\nMetric Code Size 2012")
 		(property "Reference" "C5"
-			(at -1 1.51 -0)
+			(at -1 1.51 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "d46e9a9a-b3a3-4c88-a871-5a5fc2d279f1")
@@ -37601,7 +37601,7 @@
 			)
 		)
 		(property "Value" ""
-			(at -1 -1.9 -0)
+			(at -1 -1.9 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "2e24e8c6-9608-4c79-83d4-24968fc594d5")
@@ -39747,7 +39747,7 @@
 		(at 49.3141 70.0786 180)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R22"
-			(at -0.254 1.27 -0)
+			(at -0.254 1.27 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "5765ca07-c2ea-400c-b532-7c28bddd3c06")
@@ -39760,7 +39760,7 @@
 			)
 		)
 		(property "Value" "10M"
-			(at -1.016 -2.286 -0)
+			(at -1.016 -2.286 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "30a722a4-a1bd-46e7-b60e-e3c00a751abd")
@@ -40095,7 +40095,7 @@
 		(at 242.1001 73.2536 90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R47"
-			(at -1.27 -1.27 -0)
+			(at -1.27 -1.27 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "86fe1cac-6ce1-4c3f-b2dc-5ce7caa746f1")
@@ -40269,7 +40269,7 @@
 		(at 259.6261 69.4436)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R45"
-			(at 5.08 0.762 -0)
+			(at 5.08 0.762 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "df044f17-d33e-439b-a9d6-d763e1c241b4")
@@ -40791,7 +40791,7 @@
 		(at 262.1661 73.2536 90)
 		(descr "RESISTOR\n\nMELF 0.10 W")
 		(property "Reference" "R42"
-			(at -0.762 4.826 -0)
+			(at -0.762 4.826 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "b7acfa77-5bcc-4777-82bd-2e734d795d51")
@@ -41487,7 +41487,7 @@
 		(at 264.0711 61.8236 180)
 		(descr "SMD RESISTOR\n\n1206, grid 0.0125 inch")
 		(property "Reference" "R55"
-			(at -2.0638 1.5875 -0)
+			(at -2.0638 1.5875 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "84683562-9dea-4dbc-b508-2495c11dc8b6")
@@ -41500,7 +41500,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at -2.0638 -2.2225 -0)
+			(at -2.0638 -2.2225 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "94bc873e-316d-4c7b-9cb2-5372fa8e70b2")
@@ -41870,7 +41870,7 @@
 		(uuid "5c01d62d-40a6-4eb3-9680-f619b577f618")
 	)
 	(gr_text "VIN_A"
-		(at 125.0061 146.9136 -0)
+		(at 125.0061 146.9136 0)
 		(layer "B.SilkS")
 		(uuid "257d2521-9a81-4026-a7ed-37c98969a420")
 		(effects
@@ -41882,7 +41882,7 @@
 		)
 	)
 	(gr_text "For USB or external  power,\njumper SJ_A and SJ_B to VIN\n\n"
-		(at 159.2961 136.1186 -0)
+		(at 159.2961 136.1186 0)
 		(layer "B.SilkS")
 		(uuid "21423707-59bc-441f-991d-a34d6c1b960b")
 		(effects
@@ -41894,7 +41894,7 @@
 		)
 	)
 	(gr_text "3V3_B"
-		(at 201.2061 139.9286 -0)
+		(at 201.2061 139.9286 0)
 		(layer "B.SilkS")
 		(uuid "b0162bb4-20c0-4292-86ee-cb9c68ef17f0")
 		(effects
@@ -41906,7 +41906,7 @@
 		)
 	)
 	(gr_text "VIN_B"
-		(at 201.2061 146.9136 -0)
+		(at 201.2061 146.9136 0)
 		(layer "B.SilkS")
 		(uuid "04e58eb1-66db-41aa-a796-f4a2d08631bf")
 		(effects
@@ -41918,7 +41918,7 @@
 		)
 	)
 	(gr_text "AGND"
-		(at 220.8911 61.1886 -0)
+		(at 220.8911 61.1886 0)
 		(layer "B.SilkS")
 		(uuid "bdba3184-cc8f-42dd-a1fa-22f5fb0fcea3")
 		(effects
@@ -41930,7 +41930,7 @@
 		)
 	)
 	(gr_text "3V3_B"
-		(at 220.8911 63.7286 -0)
+		(at 220.8911 63.7286 0)
 		(layer "B.SilkS")
 		(uuid "df906f26-560e-4544-9f81-ff29cd776bea")
 		(effects
@@ -41942,7 +41942,7 @@
 		)
 	)
 	(gr_text "AIN_B4"
-		(at 220.8911 66.2686 -0)
+		(at 220.8911 66.2686 0)
 		(layer "B.SilkS")
 		(uuid "33689344-46b7-4355-9071-7920a16ce053")
 		(effects
@@ -41954,7 +41954,7 @@
 		)
 	)
 	(gr_text "AIN_B5"
-		(at 220.8911 68.8086 -0)
+		(at 220.8911 68.8086 0)
 		(layer "B.SilkS")
 		(uuid "5582723d-3e18-4ab0-828e-a811309f0bb5")
 		(effects
@@ -41966,7 +41966,7 @@
 		)
 	)
 	(gr_text "Teensy Breakout A2a\nPVG 11/2021\n"
-		(at 330.1111 148.8186 -0)
+		(at 330.1111 148.8186 0)
 		(layer "B.SilkS")
 		(uuid "9677f6b7-d6db-491f-abcb-e5c2d8230616")
 		(effects
@@ -42134,7 +42134,7 @@
 		)
 	)
 	(gr_text "GND"
-		(at -5.4229 69.0626 -0)
+		(at -5.4229 69.0626 0)
 		(layer "B.SilkS")
 		(uuid "987f7a9e-20a2-4133-9a8e-9026aedc34a4")
 		(effects
